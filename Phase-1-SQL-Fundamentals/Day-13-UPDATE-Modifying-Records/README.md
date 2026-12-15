@@ -21,7 +21,7 @@ The UPDATE statement modifies existing records in a MySQL table.
 
 **Syntax:**
 ```sql
-UPDATE table_name
+UPDATE table_name 
 SET column_name = new_value
 WHERE condition;
 ```
